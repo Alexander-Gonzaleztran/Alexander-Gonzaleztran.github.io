@@ -13,10 +13,10 @@ const SITE = {
 
   // ---------- Top of the page ----------
   name: "Alexander Gonzaleztran",
-  headline: "Aerospace engineering student at UC San Diego. I design parts, simulate them, 3D print them, and fix what goes wrong.",
-  lookingFor: "Looking for engineering work in aerospace, test and experimentation, or clean energy.",
+  headline: "Aerospace engineering student at UC San Diego. I design parts, simulate them, 3D print them, and problem-solve.",
+  lookingFor: "Looking for engineering work in aerospace, test and analysis, or clean energy.",
   headshot: "headshot.jpg",
-  heroCaption: "The Aero, a tube-fin rocket. Rendered from my CAD model. Launch planned for May 2027. Orange lines show air passing through the tube fins (simplified).",
+  heroCaption: "The Aero, a tube-fin rocket. Rendered from my CAD model. Launch planned for May 2027. (Airflow is simplified)",
   email: "alexandertaino@gmail.com",
 
   // Add links here when you want them shown, for example:
@@ -32,14 +32,14 @@ const SITE = {
   about: {
     title: "Chemistry first, then planes",
     text: [
-      "I used to be into chemistry, but I realized I liked engineering more. Planes are what pulled me toward aerospace: military aviation, NASA's experimental aircraft, and the innovations behind machines like the F-111 and the X-59 Quesst.",
-      "I'm also passionate about climate change, and I plan to minor in it. In my career I want to help make technology that is useful and good for the climate.",
-      "Outside of engineering I hike, play tennis and piano, read, 3D print, and play puzzle and strategy games.",
+      "While I still love chemistry, I realized I liked engineering more. Planes are what pulled me toward aerospace: military aviation, NASA's experimental aircraft, and the innovations behind machines like the F-111 and the X-59 Quesst.",
+      "I'm also passionate about climate change, and I plan to minor in it. In my career I want to help make greener technology such as sustainable aviation fuels.",
+      "Outside of engineering I love to hike, play tennis and piano, read, 3D print, and play puzzle and strategy games.",
     ],
     facts: [
       { label: "Degree", value: "BS Aerospace Engineering, Flight Dynamics & Controls" },
       { label: "School", value: "UC San Diego, class of June 2029" },
-      { label: "GPA", value: "3.84" },
+      { label: "GPA", value: "3.86" },
       { label: "Based in", value: "San Diego, California" },
     ],
   },
@@ -59,10 +59,10 @@ const SITE = {
       cover: "aero-cover.jpg",
       lead: "A tube-fin rocket I designed as a prototype model for my 5-person team in UC San Diego's Rocket Propulsion Laboratory.",
       story: [
-        { label: "Problem", text: "Our team is building a G-class rocket that will carry an egg, to see whether it survives the flight without cracking." },
+        { label: "Problem", text: "Our team is building a G-class rocket and launching it at Friends of Amateur Rocketry to learn how to design, test, and build a rocket. As an additional challenge, our rocket will carry an egg, to see whether it survives the flight without cracking." },
         { label: "What I did", text: "I modeled the rocket in CAD: nose cone, egg payload, fin can and motor retainer, with space for the avionics bay and motor. The nose section is a friction fit in the body tube, and the egg sits inside a threaded shoulder. Then I simulated the flight in OpenRocket and ran CFD on the model at 50 m/s." },
         { label: "What to watch", text: "OpenRocket warns that it may not simulate the gaps between tube fins accurately, so its stability numbers are estimates. In the simulation, stability starts near 0.84 calibers and settles near 1.68." },
-        { label: "Next", text: "Print the nose cone, fin can and motor retainer, then launch in May 2027. So far it has only been tested in simulation." },
+        { label: "Next", text: "We are looking to finalize a design, print the nose cone, fin can and motor retainer, then launch in May 2027. So far it has only been tested in simulation." },
       ],
       numbersTitle: "Predicted by OpenRocket",
       numbers: [
@@ -96,14 +96,14 @@ const SITE = {
       cover: "box-cover.jpg",
       lead: "A web app where anyone can design a custom laser-cut box. I co-engineered it with a partner for Tico Laser Creations, during my internship at Telaeris.",
       story: [
-        { label: "Problem", text: "A laser-cut box only fits together if every finger joint accounts for the thickness of the material and the width the laser burns away." },
+        { label: "Problem", text: "All boxes were manually designed which led to slow processing times and less room for customer creativity. Additionally, a laser-cut box only fits together if every finger joint accounts for the thickness of the material and the width the laser burns away." },
         { label: "What we built", text: "You set the size, material thickness and laser width, and the app works out the panels, joints and lid. You can add artwork, turn the box in 3D, pull it apart to see how it fits, and check how the parts lay out on the sheet." },
-        { label: "Under the hood", text: "Vue, TypeScript and Rails, with laser-ready SVG, DXF and PDF exports, Stripe payment, and English and Spanish versions." },
-        { label: "What I took from it", text: "It was a bit outside my field. I got better at coding and CAD, and learned laser cutting along the way." },
+        { label: "What we used", text: "Vue, TypeScript and Rails, with laser-ready SVG, DXF and PDF exports, Stripe payment, and English and Spanish versions." },
+        { label: "What I took from it", text: "It was way outside of my field. However, I got better at coding and CAD, and learned laser cutting along the way. It taught me how to iterate prototypes and designs, and research to problem-solve" },
       ],
       link: { label: "Try it at box.ticocreations.com", url: "https://box.ticocreations.com/" },
       gallery: [
-        { image: "box-3d.jpg", caption: "The 3D view, with the box partly pulled apart to show the finger joints", wide: true },
+        { image: "box-3d.jpg", caption: "The 3D view, with the box partly exploded to show the finger joints", wide: true },
         { image: "box-review.jpg", caption: "The review step: cut layout, material estimate and finished box" },
         { image: "box-templates.jpg", caption: "Ready-made designs to start from" },
       ],
@@ -117,10 +117,10 @@ const SITE = {
       cover: "vent-cover.jpg",
       lead: "A two-part window adapter that vents laser cutter exhaust outside at Telaeris, where I intern.",
       story: [
-        { label: "Problem", text: "The laser cutter's fumes had to go out the window. The ventilation unit moved around often, so the adapter also had to come off quickly." },
-        { label: "What went wrong", text: "My first version screwed together. I had not accounted properly for the printer's tolerances, so it was very hard to screw in and out." },
+        { label: "Problem", text: "The laser cutter's fumes had to go out the window as having the ventilation unit indoors severely tainted teh air quality. The ventilation unit moved around often, so the adapter also had to come off quickly." },
+        { label: "What went wrong", text: "My first version screwed together, making it tedious to attach and detach. I had not accounted properly for the printer's tolerances, so it was very hard to screw in and out." },
         { label: "What I did", text: "I researched and tested to find the right tolerances for that printer, then prototyped a new design that snaps together instead." },
-        { label: "Result", text: "The snap fit is fast and still airtight. After I installed it, an air quality meter went from \"very unhealthy\" to \"good\"." },
+        { label: "Result", text: "The snap fit is fast and still airtight. After I installed it, an air quality meter went from \"very unhealthy\" to \"good\" as particulates, volatile organic compounds, and more greatly decreased." },
       ],
       gallery: [
         { image: "vent-cad.jpg", caption: "CAD model of the two halves", wide: true },
@@ -137,9 +137,9 @@ const SITE = {
       cover: "companion-extended-red.jpg",
       lead: "A 3D printed lamp for my dorm with a shade that telescopes up out of the cube.",
       story: [
-        { label: "Problem", text: "I wanted a lamp for my dorm, and I really like the game Portal." },
+        { label: "Goal", text: "I wanted a compact lamp for my dorm, and I really like the game Portal." },
         { label: "What I did", text: "I made the whole thing myself: the model, the connections and the telescoping shade. I also set up the prints to waste as little purge material as possible." },
-        { label: "What went wrong", text: "The small pins that join the two parts of the shade would not print well. I prototyped, tested and adjusted the tolerances until they did." },
+        { label: "What went wrong", text: "The small pins that join the two parts of the shade would not print well and broke easily. I prototyped, tested and adjusted the tolerances until they reliably did." },
         { label: "Result", text: "The shade telescopes the way I designed it to, and the lamp works perfectly." },
       ],
       gallery: [
@@ -159,7 +159,7 @@ const SITE = {
       cover: "salt-night-1.jpg",
       lead: "A printed cover that keeps the salt in and the light low.",
       story: [
-        { label: "Problem", text: "I owned a Himalayan salt lamp for years and never used it. Salt got everywhere, and it was too bright." },
+        { label: "Problem", text: "I owned a Himalayan salt lamp for years and never used it. Salt got everywhere, and it was too bright when I wanted to use it at night." },
         { label: "What I did", text: "I designed a cover from separate panels, corner rods, a base and a lid, with cutouts inspired by Minecraft." },
         { label: "What went wrong", text: "The thin corner rods wobbled when printed standing up and turned to spaghetti near the top. I printed them lying down and reshaped the connections so they didn't overhang too much." },
         { label: "Result", text: "No more salt everywhere, and a dimmer light." },
@@ -183,7 +183,7 @@ const SITE = {
       story: [
         { label: "Goal", text: "Design a whole game: rules that are fair and pieces that are compact, detailed and in proportion to each other." },
         { label: "What I did", text: "I modeled and printed the terrain tiles, scaling everything so the board stays small without losing detail." },
-        { label: "What went wrong", text: "Playtests with coworkers and friends showed that some rules were unfair, so I changed them." },
+        { label: "What went wrong", text: "Playtests with coworkers and friends showed that some rules were unfair, so I changed them. Modeling the tiles was also difficult at first, but taught me many new CAD techniques throughout." },
         { label: "Now", text: "Many pieces are printed and a set of rules is written. I'm still working on both." },
       ],
       gallery: [
@@ -239,15 +239,15 @@ const SITE = {
       "I presented the poster at a conference with about 500 attendees.",
     ],
     image: "poster-airfoils.jpg",
-    caption: "Final poster, STEAM Night 2024. Names in the acknowledgements are replaced for privacy. The CFD images and data come from the studies cited on it.",
+    caption: "Final poster, STEAM Night 2024. Names in the acknowledgements are replaced for privacy. The CFD images and data come from the cited studies.",
   },
 
   // ---------- More work ----------
   more: [
-    { image: "cad-otter.jpg", name: "Otter pencil holder", text: "The curled tail holds the pencil. CAD model." },
+    { image: "cad-otter.jpg", name: "Otter pencil holder", text: "The curled tail holds the pencil. CAD model. I learned so much about lofts." },
     { image: "cad-chess.jpg", name: "Chess set", text: "Board and all six piece types. CAD model." },
-    { image: "cad-grass-lamp.jpg", name: "Grass block lamp", text: "A second Minecraft-inspired lamp that opens. CAD model." },
-    { image: "game-dungeon.png", name: "Dungeon puzzle game", text: "Python and Pygame, with levers, portals and fake walls. This is level 1, drawn from the game's own map and art." },
+    { image: "cad-grass-lamp.jpg", name: "Grass block lamp", text: "A second Minecraft-inspired lamp that opens. CAD model. I designed everything and wanted to make a mini magnetic board." },
+    { image: "game-dungeon.png", name: "Dungeon puzzle game", text: "An old final project. Python and Pygame, with levers, portals and fake walls. This is level 1, drawn from the game's own map and art." },
   ],
 
   // ---------- Skills ----------
@@ -260,7 +260,7 @@ const SITE = {
 
   // ---------- Contact ----------
   contact: {
-    title: "Have something that needs designing, testing or fixing?",
-    text: "I'd like to hear about it.",
+    title: "Let's build something innovative together.",
+    text: "I'm looking for an internship and would love to talk.",
   },
 };
