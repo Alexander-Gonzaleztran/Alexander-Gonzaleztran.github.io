@@ -12,7 +12,7 @@
   const flow = AIRFLOW.map(([tube, o, d]) => `<path class="${tube ? "near" : ""}" style="--o:${o}px" d="${d}"/>`).join("");
 
   const project = (p, i) => `<section class="band proj ${e(p.look)} ${i % 2 ? "flip" : ""}" id="${e(p.id)}"><div class="in">
-    <div class="cols"><div><h2>${e(p.name)}</h2><p class="status">${e(p.status)}</p><p class="lead">${e(p.lead)}</p>
+    <div class="cols"><div><h2>${e(p.name)}</h2><p class="status${/^(live|finished|installed)/i.test(p.status) ? " done" : ""}">${e(p.status)}</p><p class="lead">${e(p.lead)}</p>
       <dl class="story">${p.story.map(s => `<dt>${e(s.label)}</dt><dd>${e(s.text)}</dd>`).join("")}</dl>
       ${p.link ? `<p class="golink">${ext(p.link)}</p>` : ""}
       ${p.note ? `<p class="note">${e(p.note)}</p>` : ""}</div>

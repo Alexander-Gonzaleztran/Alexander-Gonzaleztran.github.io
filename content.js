@@ -76,6 +76,7 @@ const SITE = {
         { image: "part-nose.png", name: "Nose cone", text: "Ogive shape, to be printed in PLA" },
         { image: "part-egg.png", name: "Egg", text: "The payload. The goal is no cracks" },
         { image: "part-shoulder.png", name: "Shoulder", text: "Threaded, with the egg housed inside" },
+        { image: "part-recovery.png", name: "Recovery", text: "Space for the 24 in nylon parachute" },
         { image: "part-avbay.png", name: "Avionics bay", text: "Placeholder for the electronics" },
         { image: "part-fincan.png", name: "Fin can", text: "Four tube fins on one ring" },
         { image: "part-retainer.png", name: "Motor retainer", text: "Holds the AeroTech G80T motor" },
@@ -117,7 +118,7 @@ const SITE = {
       cover: "vent-cover.jpg",
       lead: "A two-part window adapter that vents laser cutter exhaust outside at Telaeris, where I intern.",
       story: [
-        { label: "Problem", text: "The laser cutter's fumes had to go out the window as having the ventilation unit indoors severely tainted teh air quality. The ventilation unit moved around often, so the adapter also had to come off quickly." },
+        { label: "Problem", text: "The laser cutter's fumes had to go out the window as having the ventilation unit indoors severely tainted the air quality. The ventilation unit moved around often, so the adapter also had to come off quickly." },
         { label: "What went wrong", text: "My first version screwed together, making it tedious to attach and detach. I had not accounted properly for the printer's tolerances, so it was very hard to screw in and out." },
         { label: "What I did", text: "I researched and tested to find the right tolerances for that printer, then prototyped a new design that snaps together instead." },
         { label: "Result", text: "The snap fit is fast and still airtight. After I installed it, an air quality meter went from \"very unhealthy\" to \"good\" as particulates, volatile organic compounds, and more greatly decreased." },
