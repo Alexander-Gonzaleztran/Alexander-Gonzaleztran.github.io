@@ -190,7 +190,7 @@ const SITE = {
       gallery: [
         { image: "hex-board.jpg", caption: "The board so far, seen from above", wide: true },
       ],
-      stripTitle: "Seven of the printed tiles",
+      stripTitle: "Nine of the printed tiles",
       strip: [
         { image: "tile-rock.jpg", caption: "Rock" },
         { image: "tile-forest.jpg", caption: "Forest" },
@@ -199,6 +199,8 @@ const SITE = {
         { image: "tile-wall.jpg", caption: "Wall" },
         { image: "tile-geyser.jpg", caption: "Geyser" },
         { image: "tile-plains.jpg", caption: "Plains" },
+        { image: "tile-cave.jpg", caption: "Cave" },
+        { image: "tile-wasteland.jpg", caption: "Wasteland" },
       ],
       note: "Not affiliated with CATAN.",
     },
